@@ -1,7 +1,7 @@
 .clickable {
     position: absolute;
     cursor: pointer;
-    border: 5px solid white;
+    /* border: 5px solid white; */
 }
 
 #body {
@@ -18,11 +18,22 @@
     height: 61.667%;
 }
 
-#back-button {
-    left: 88.75%;
+.back-button {
+    left: 0%;
     top: 75%;
     width: 11.25%;
     height: 25%;
+    /* background-image: url("assets/img/arrow.webp");
+    background-size: cover;
+    background-repeat: no-repeat; */
+    font-size: 100px;
+    text-decoration: none;
+    color: white;
+    opacity: 15%;
+}
+
+#desk-back {
+    left: 95%;
 }
 
 /* Body */

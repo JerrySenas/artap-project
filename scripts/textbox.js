@@ -36,9 +36,8 @@ export function queueText(texts, callback=()=>{}) {
         dialogueQueue = [texts];
     }
     dialogueIndex = 1;
-    document.addEventListener("keydown", event => {
-        if (!enterCodes.includes(event.code)) return;
 
+    const advanceText = () => {
         if (isTyping) {
             clearTimeout(typingTimeout);
             document.getElementById('textbox').innerHTML = dialogueQueue[dialogueIndex - 1];
@@ -53,9 +52,16 @@ export function queueText(texts, callback=()=>{}) {
             showText("");
             callback();
         }
-    })
-
+    }
     showText(dialogueQueue[0]);
+
+    document.addEventListener("keydown", (event) => {
+        if (!enterCodes.includes(event.code)) return;
+        advanceText();
+    })
+    document.getElementById("textbox").addEventListener("click", (event) => {
+        advanceText();
+    })
 }
 
 export function randomText(texts, callback) {

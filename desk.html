@@ -13,13 +13,12 @@
 <body>
     <div class="screen">
         <div class="bg" id="desk-bg">
-            <a href="room.html" class="clickable" id="back-button"></a>
+            <a href="room.html" class="clickable back-button" id="desk-back">&#10095;</a>
             <div class="clickable" id="fan"></div>
-            <a href="computer.html" class="clickable" id="computer"></a>
+            <div class="clickable" id="computer"></div>
             <div class="clickable" id="cube"></div>
             <div class="clickable" id="inhaler"></div>
             <div class="clickable" id="poster"></div>
-            <div class="clickable" id="printer"></div>
             <div class="clickable" id="calendar"></div>
             <div class="clickable" id="rose"></div>
             <div class="clickable" id="merch"></div>
@@ -39,9 +38,9 @@
         </div>
     </div>
 
-    <audio id="bg-music" loop>
-        <source src="assets/audio/bg.webm" type="audio/webm">
+    <audio id="bg-music" loop autoplay>
+        <source src="https://file.garden/awLRPvpJoxP6SJCF/bg.webm" type="audio/webm">
     </audio>
-    <script type="module" src="scripts/room.js"></script>
+    <script type="module" src="scripts/desk.js"></script>
 </body>
 </html>

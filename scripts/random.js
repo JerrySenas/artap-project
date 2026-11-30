@@ -25,26 +25,17 @@ const CARD_IMAGES = [
 
 export function pair(x, y) {
     // Szudzik's pairing function
-    return y > x ? (y*y + x) : (x*x + x + y);
-}
-
-export function unpair(z) {
-    var q = Math.floor(Math.sqrt(z));
-    var l = z - q*q;
-    return l < q ? [l, q] : [q, l - q];
+    return x*22 + y;
 }
 
 export function random() {
     const first = Math.floor(Math.random() * CARD_IMAGES.length);
-    let second;
-    do {
-        second = Math.floor(Math.random() * CARD_IMAGES.length);
-    } while (first === second);
+    const second = Math.floor(Math.random() * CARD_IMAGES.length);
 
     document.querySelector("#card1 #card-front").style.backgroundImage = `url(assets/img/tarot/${CARD_IMAGES[first]})`
     document.querySelector("#card2 #card-front").style.backgroundImage = `url(assets/img/tarot/${CARD_IMAGES[second]})`
 
-    return first < second ? pair(first, second) : pair(second, first);
+    return first*22 + second;
 }
 
 export function choose(choices) {

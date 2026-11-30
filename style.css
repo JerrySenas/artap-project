@@ -32,7 +32,7 @@ body {
 }
 
 #home-bg {
-    background-image: url("assets/img/home.png");
+    background-image: url("assets/img/home.jpg");
 }
 
 #body-bg {
@@ -49,6 +49,14 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed;
     align-items: center;
+}
+
+#ceil-bg {
+    background-image: url("assets/img/ceil.jpg");
+}
+
+#empty-bg {
+    background-image: url("assets/img/empty.jpg");
 }
 
 #textbox {
@@ -103,6 +111,7 @@ body {
     height: 100%;
     -webkit-backface-visibility: hidden; /* Safari */
     backface-visibility: hidden;
+    border-radius: 3px;
 }
 
 #card-front {
@@ -110,9 +119,10 @@ body {
 }
 
 #card-back {
-  background-color: dodgerblue;
-  color: white;
-  transform: rotateY(0deg);
+    border: 2px solid white;
+    background-color: gray;
+    color: white;
+    transform: rotateY(0deg);
 }
 
 #gallery-trigger {
@@ -163,4 +173,11 @@ body {
 
 .arrow:hover {
     color: gray;
+}
+
+#secret {
+    margin-top: 5%;
+    text-decoration: none;
+    color: gray;
+    font-size: 9px;
 }
